@@ -455,7 +455,7 @@ root.addEventListener('change',e=>{if(e.target.id=='tpf'){const f=e.target.files
 addEventListener('online',()=>{NET=true;D.recs.forEach(e=>e.sync=false);if(!cur)render();say('Retour en ligne.')});addEventListener('offline',()=>{NET=false;say('Hors réseau : la saisie continue.')});
 root.addEventListener('touchmove',e=>{if($('#wz').hidden||e.touches.length>1)return;const n=e.composedPath().find(n=>n.matches&&n.matches('.wq,.toc,.ms,textarea,.sh>div,.tm'));if(!n||n.scrollHeight<=n.clientHeight&&n.scrollWidth<=n.clientWidth)if(e.cancelable)e.preventDefault()},{passive:false});
 addEventListener('resize',()=>{if(!!mob()!=was)render()});
-render();tplLoad().then(t=>{if(t&&!cur&&!sheet)render()});if(!D.me)meNew();
+render();tplLoad().then(t=>{if(t&&!cur&&!sheet)render()});
 })();
 </script>
 </body>
